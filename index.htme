@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StartGo Captain Privacy Policy</title>
+</head>
+<body>
+<h1>Privacy Policy for StartGo Captain</h1>
+<p>Effective date: [Insert Date]</p>
+<p>StartGo Captain (“we”, “our”, or “us”) respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, and share your data when you use our mobile application.</p>
+
+<h2>1. Information We Collect</h2>
+<ul>
+<li>Personal Information: Phone number, name, and account details used for registration and OTP verification.</li>
+<li>Location Information: GPS location for providing ride and navigation services.</li>
+<li>Device Information: Device model, OS version, and unique device identifiers.</li>
+<li>Camera and Storage: Access to camera and device storage for uploading documents or profile pictures.</li>
+<li>Network Information: Connectivity data for app functionality.</li>
+</ul>
+
+<h2>2. How We Use Your Information</h2>
+<ul>
+<li>Authenticate and verify users (OTP verification).</li>
+<li>Provide location-based services and navigation.</li>
+<li>Improve app performance and user experience.</li>
+<li>Communicate important updates or support information.</li>
+<li>Ensure app security and prevent unauthorized access.</li>
+</ul>
+
+<h2>3. Sharing Your Information</h2>
+<p>We do not sell your personal data. We may share information with:</p>
+<ul>
+<li>Service providers to support app functionality (e.g., Firebase for authentication and analytics).</li>
+<li>Legal authorities if required by law or for fraud prevention.</li>
+</ul>
+
+<h2>4. Data Security</h2>
+<p>We implement reasonable technical and administrative measures to protect your information. However, no method of transmission or storage is 100% secure.</p>
+
+<h2>5. Children’s Privacy</h2>
+<p>Our app is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+
+<h2>6. Your Choices</h2>
+<ul>
+<li>You can update your profile and account information at any time.</li>
+<li>You can disable location permissions, but some features may not function properly.</li>
+</ul>
+
+<h2>7. Contact Us</h2>
+<p>For questions or concerns about this Privacy Policy, please contact us at:</p>
+<p>Email: support@startgo.com<br>
+Website: <a href="https://www.startgo.com">https://www.startgo.com</a></p>
+
+</body>
+</html>
